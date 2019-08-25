@@ -10,4 +10,4 @@ Atualmente, a agenda contém as seguintes funções:
 * Buscar contato
 * Encerrar
 
-![Menu da Agenda](https://prnt.sc/oxewr5)
+![Menu da Agenda](images/agenda_p1.png)
