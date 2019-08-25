@@ -10,4 +10,4 @@ Atualmente, a agenda contém as seguintes funções:
 * Buscar contato
 * Encerrar
 
-![Menu da Agenda](images/agenda_p1.png)
+<img src="images/agenda_p1.png"/> ![](images/k8s-dashboard.png)
