@@ -10,4 +10,4 @@ Atualmente, a agenda contém as seguintes funções:
 * Buscar contato
 * Encerrar
 
-
+![Menu da Agenda](https://imgur.com/a/IEZeZag)
